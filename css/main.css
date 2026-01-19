@@ -1,0 +1,66 @@
+*{margin:0px;padding:0px}
+header{background-color: darkgreen;color:white;padding:15px;flex:1}
+.logo{font-size:20px;border: 5px solid white;padding-top: 5px;padding-right: 15px;padding-top: 5px;padding-left: 15px;padding-bottom: 15px;justify-content: left;text-align: left;padding:5px}
+.Slogan{color: aquamarine;font-size: 32px;text-align: center;}
+.Menu{flex:1;text-align: right; color:white;}
+Main#content{background-color: bisque;color: black;padding-right: 100px;padding-top: 30px;padding-left: 100px;padding-bottom: 30px;font-size: 16px;}
+h1#heading{color: red;text-align: center;margin-top: 30px;}
+footer#content{background-color: black; color: white;padding: 30px;align-content: center;text-align:center;}
+img#image{width:100%;margin-bottom: 50px;}
+p{text-align: center;font-size: 16px;margin-bottom: 15px;}
+.boxes{border: 2px solid black; padding: 15px;display:flex}
+.box1{width:100%}
+
+
+/*{margin:0px; padding:0px}
+How to write CSS rule:
+target { rule-name: rule-value; }
+
+
+Possible Target:
+- HTML element (<header>)
+- Elements w/ Assigned Class (.grid-box)
+- Elements w/ Assigned ID (#menu)s
+
+Example:
+1. Change text color in a container with assigned class name "demo"
+.demo { 
+    color:red;
+}
+
+2. 2px black border with 15px padding all around for an element with assigned class name "box" in a container with assigned class name "grid-container"
+.grid-container .box {
+    border:2px solid black;
+    padding:15px;
+*/
+
+/* Content Starter */
+main {
+    
+}
+
+
+/* Flex Box Starter */
+/* REMEMBER 1: This is just to initiate flex display, you still need to assign rule to its children */
+.flex-container { 
+    display:flex; 
+    align-items:center;
+}
+
+/* Table Starter */
+#schedule-table { 
+    border-collapse:collapse;
+}
+#schedule-table > tbody > tr > th,
+#schedule-table > tbody> tr > td { 
+    border:1px solid black;
+}
+
+/* Grid Box Starter */
+/* REMEMBER 1: There are placeholders in the rule, please change them accordingly */
+/* REMEMBER 2: This is to initiate grid display, you still need to assign rules for its children to determine how many grid columns they take up respectively */
+.grid-container { 
+    display:grid; 
+    grid-template-columns:repeat([number of times],[unit]); 
+    gap:[value]
+}
